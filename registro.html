@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro</title>
+</head>
+<body>
+    <h1>pagina de registro</h1>
+    <nav>
+        <a href="/index.html" target="_blank">Home</a>
+    </nav>
+
+<!--FORMULARIO DE REGISTRO-->
+<form action="#">
+        <label for="nombre">ingrese su nombre: </label><br>
+        <input type="text" id="nombre" placeholder="nombre" required size="10"><br><br>
+
+        <label for="email">ingresr su correo</label><br>
+        <input type="email" id="email" placeholder="email" ><br><br>
+
+        <label for="password">ingrese su contraseña</label> <br>
+        <input type="password " id="password"placeholder="contraseña"><br>
+
+        <label for="edad">ingrese su edad</label><br>
+        <input type="number" id="edad"><br><br>
+
+        <label for="fecha">fecha de nacimiento</label><br>
+        <input type="date" id="date" placeholder=" fecha"><br>
+
+        <p>Género</p><br>
+        <input type="radio" id="masculino" name="genero"><br>
+        <label for="masculino">masculini</label><br>
+
+        <input type="radio" id="masculino" name="genero"><br>
+        <label for="femenino">femenno</label><br>
+
+        <input type="radio" id="masculino" name="genero"><br>
+        <label for="otro">otro</label><br>
+
+        <label for="ciudad">ciudad</label><br>
+        <select name="ciudad" id="ciudad">
+                <option value="cuenca">Cuenca</option>
+                <option value="guayaquil">guayaquil</option>
+                <option value="quito">Quito</option>
+        </select><br><br>
+
+        <label for="">Escriba sus comentarios</label><br>
+        <textarea name="comentario" id="comentario" rows="5" cols="40"></textarea>
+
+        <label for="foto">suba su fotografia</label><br>
+        <input type="file" id="foto"><br><br>
+
+        <input type="checkbox" id="condiciones">
+        <label for="condiciones">Acepto los terminos  condiciones</label>
+
+        <!--BOTONES-->
+        <button type="button" onclick="alert( 'hola mundo') ">Boton Simple</button>
+
+        <input type="submit" value="Boton de registrar">
+
+        <input type="reset" value="limpiar formulario" > 
+    </form>
+</body>
+</html>
